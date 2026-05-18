@@ -233,8 +233,8 @@ export function Hero() {
                 Contact Me
               </motion.button>
               <motion.a
-                href="/Divakar_Ravi_Resume.jpg"
-                download="Divakar_Ravi_Resume.jpg"
+                href="/Divakar_Ravi_Resume.png"
+                download="Divakar_Ravi_Resume.png"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="flex items-center gap-2 px-6 py-3 rounded-lg border border-slate-700 text-slate-300 hover:text-white hover:border-slate-500 font-semibold text-sm transition-all duration-300"

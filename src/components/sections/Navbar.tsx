@@ -103,8 +103,8 @@ export function Navbar() {
             <div className="flex items-center gap-3">
               <ThemeToggle />
               <motion.a
-                href="/Divakar_Ravi_Resume.jpg"
-                download="Divakar_Ravi_Resume.jpg"
+                href="/Divakar_Ravi_Resume.png"
+                download="Divakar_Ravi_Resume.png"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="hidden lg:flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-gradient-to-r from-sky-500 to-blue-600 text-white hover:shadow-lg hover:shadow-sky-500/25 transition-all duration-300"
@@ -152,8 +152,8 @@ export function Navbar() {
                 </motion.button>
               ))}
               <a
-                href="/Divakar_Ravi_Resume.jpg"
-                download="Divakar_Ravi_Resume.jpg"
+                href="/Divakar_Ravi_Resume.png"
+                download="Divakar_Ravi_Resume.png"
                 className="mt-2 px-4 py-3 text-sm font-medium rounded-lg bg-gradient-to-r from-sky-500 to-blue-600 text-white text-center"
               >
                 Download Resume
